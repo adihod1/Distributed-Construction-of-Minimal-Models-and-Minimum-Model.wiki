@@ -1,1 +1,6 @@
-Welcome to the Distributed-Construction-of-Minimal-Models-and-Minimum-Model wiki!
+# Distributed-Construction-of-Minimal-Models-and-Minimum-Model
+
+## Disclaimer
+
+## License
+
