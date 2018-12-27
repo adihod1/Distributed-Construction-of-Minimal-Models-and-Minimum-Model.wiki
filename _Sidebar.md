@@ -1,8 +1,8 @@
-- [Home](../wiki)
+- [Home]()
 
 - Meetings:
   - Academic Advisor:
-    - [First Meeting](../wiki/Advisor-First-Meeting)
+    - [First Meeting](Advisor-First-Meeting)
     - [Second Meeting](Advisor-Second-Meeting)
 
 - Project Documents
