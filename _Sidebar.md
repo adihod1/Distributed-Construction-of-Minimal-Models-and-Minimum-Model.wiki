@@ -1,4 +1,4 @@
-- [Home](../)
+- [Home](..)
 
 - Meetings:
   - Academic Advisor:
