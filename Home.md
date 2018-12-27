@@ -1,5 +1,5 @@
 # Distributed Construction of Minimal Models and Minimum Model
-This research project is advised and guided by Prof. Rachel Ben Eliyahu Zohary.
+**This research project is advised and guided by Prof. Rachel Ben Eliyahu Zohary.**
 
 This project is about developing a distributed algorithm for a construction of minimum models and a minimum model.
 
