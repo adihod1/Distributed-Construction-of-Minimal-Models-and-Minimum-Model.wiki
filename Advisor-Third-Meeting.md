@@ -11,7 +11,8 @@ Discuss on the progress of writing the pseudo code
 ## Issues that Discussed
 1. Discuss on search algorithms to traverse the dependency graph.
 2. We figured that search algorithms are not useful to solve the problem.
-3. Changing the project to distributed constructions.  
+3. Changing the project to distributed constructions. 
+4. Chose workspace and program language. 
 
 ## TODO
 1. Write a pseudo code.
