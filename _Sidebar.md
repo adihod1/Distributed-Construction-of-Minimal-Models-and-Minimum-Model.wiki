@@ -1,6 +1,7 @@
 - [Home](../wiki)
 
 - Meetings:
-  - Kick-Off Meeting
+  - Academic Advisor:
+    - [First Meeting](../Advisor-First-Meeting)
 
 - Project Documents
