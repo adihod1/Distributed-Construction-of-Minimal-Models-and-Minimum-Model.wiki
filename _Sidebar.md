@@ -1,4 +1,4 @@
-- [Home](../wiki)
+- [Home](.)
 
 - Meetings:
   - Academic Advisor:
