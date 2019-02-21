@@ -9,4 +9,4 @@
     - [Alpha Report](Alpha-Report-Meeting)
 
 - Project Documents
- - [First Report](../blob/master/Documents/Proposal.pdf)
+  - [First Report](../blob/master/Documents/Proposal.pdf)
