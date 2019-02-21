@@ -9,4 +9,4 @@
     - [Alpha Report](Alpha-Report-Meeting)
 
 - Project Documents
- - [First Report](../Documents/אלגוריתם מבוזר לחישוב מודלים מינימליים ומודל מינימום - עדי הלאלי.pdf)
+ - [First Report](../Documents/Proposal.pdf)
