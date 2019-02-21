@@ -9,4 +9,4 @@
     - [Alpha Report](Alpha-Report-Meeting)
 
 - Project Documents
- - [First Report](../Documents)
+ - [First Report](./)
