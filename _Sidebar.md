@@ -6,6 +6,6 @@
     - [Second Meeting](Advisor-Second-Meeting)
     - [First Project Report](First-Report-Meeting)
     - [Third Meeting](Advisor-Third-Meeting)
-    - [Alpha Report] (Alpha-Report-Meeting)
+    - [Alpha Report](Alpha-Report-Meeting)
 
 - Project Documents
