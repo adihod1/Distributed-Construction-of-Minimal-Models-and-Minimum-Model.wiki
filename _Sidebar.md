@@ -12,3 +12,4 @@
 
 - Project Documents
   - [First Report](../blob/master/Documents/Proposal.pdf)
+  - [Alpha Report](../blob/master/Documents/Alpha-report.pdf)
